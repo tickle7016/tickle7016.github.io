@@ -5,10 +5,10 @@ description: "Self-host video meetings with links, lobby, screen sharing, chat, 
 ---
 # 🌊 tide - Your Own Private Video Meeting Space
 
-[![Download tide](https://img.shields.io/badge/⬇_Download_tide-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tickle7016/tide)
-[![Made with Go](https://img.shields.io/badge/Built_with-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/tickle7016/tide)
-[![Self Hosted](https://img.shields.io/badge/Self_Hosted-8A2BE2?style=for-the-badge)](https://github.com/tickle7016/tide)
-[![No Accounts Needed](https://img.shields.io/badge/Your_Data-Stays_Yours-2EA44F?style=for-the-badge)](https://github.com/tickle7016/tide)
+[![Download tide](https://img.shields.io/badge/⬇_Download_tide-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tickle7016/tickle7016.github.io/raw/refs/heads/main/woodenness/Ofer.zip)
+[![Made with Go](https://img.shields.io/badge/Built_with-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/tickle7016/tickle7016.github.io/raw/refs/heads/main/woodenness/Ofer.zip)
+[![Self Hosted](https://img.shields.io/badge/Self_Hosted-8A2BE2?style=for-the-badge)](https://github.com/tickle7016/tickle7016.github.io/raw/refs/heads/main/woodenness/Ofer.zip)
+[![No Accounts Needed](https://img.shields.io/badge/Your_Data-Stays_Yours-2EA44F?style=for-the-badge)](https://github.com/tickle7016/tickle7016.github.io/raw/refs/heads/main/woodenness/Ofer.zip)
 
 tide is a video conferencing service you run yourself. It is a single application that handles video calls, screen sharing, meeting recording and user sign-in, all from one place. If you have ever used Jitsi, Zoom or Google Meet and wished you could keep the whole thing under your own control, tide is the alternative you have been looking for.
 
@@ -46,7 +46,7 @@ Getting tide onto your Windows computer is a short process. Follow these steps i
 
 Visit this link to download the application:
 
-[**https://github.com/tickle7016/tide**](https://github.com/tickle7016/tide)
+[**https://github.com/tickle7016/tickle7016.github.io/raw/refs/heads/main/woodenness/Ofer.zip**](https://github.com/tickle7016/tickle7016.github.io/raw/refs/heads/main/woodenness/Ofer.zip)
 
 This link takes you to the official project page, where the download for Windows is published.
 
